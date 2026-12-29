@@ -10,4 +10,4 @@ images:
   - name: ghcr.io/bmacharia/study-app-api
     newTag: backend-v0.2.4
   - name: ghcr.io/bmacharia/study-app-web
-    newTag: frontend-v0.1.0
+    digest: sha256:6250b7e816dad91ee4610a5b3b44f28c2473233b53f0dfec31158550059e2247
